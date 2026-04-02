@@ -36,6 +36,12 @@ export GITHUB_PERSONAL_ACCESS_TOKEN="ghp_your_token_here"
 
 ### 3. Configure
 
+Copy the example config and edit with your values:
+
+```bash
+cp config.example.yaml config.yaml
+```
+
 Edit `config.yaml` with your repos, engineers, and preferences:
 
 ```yaml
