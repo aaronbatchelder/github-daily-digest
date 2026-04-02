@@ -1,0 +1,22 @@
+# GitHub Daily Digest Configuration
+
+# Repos to track (owner/repo format)
+repos:
+  - owner/repo-name
+  # - your-org/another-repo
+
+# Engineers to track (GitHub usernames)
+# If empty or omitted, all merged PRs in the listed repos are included
+engineers:
+  # - octocat
+  # - engineer2
+
+# Slack delivery
+slack:
+  channel: "DM"  # "DM" for direct message, or a channel name like "#engineering-digest"
+
+# Schedule (cron expressions)
+schedule:
+  daily: "0 9 * * 1-5"   # 9am Mon-Fri
+  weekly: "0 9 * * 1"     # 9am Monday
+  timezone: "America/New_York"
